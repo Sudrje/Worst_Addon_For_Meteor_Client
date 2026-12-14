@@ -63,6 +63,8 @@ tasks {
     withType<JavaCompile>().configureEach {
         options.compilerArgs.addAll(
             listOf(
+                "--enable-preview",
+                "--source", "21",
                 "-Xlint:deprecation",
                 "-Xlint:unchecked"
             )
